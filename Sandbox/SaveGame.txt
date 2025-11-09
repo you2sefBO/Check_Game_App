@@ -1,0 +1,7 @@
+Roi (4,7) [Blanc]
+Tour (0,7) [Blanc]
+Cavalier (1,7) [Blanc]
+Fou (2,7) [Blanc]
+Reine (3,7) [Blanc]
+Pion (1,6) [Blanc]
+Roi (4,0) [Noir]

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="248.0" prefWidth="280.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="joueur.JoueursController">
+   <children>
+      <TableView fx:id="table" layoutX="6.0" prefHeight="200.0" prefWidth="272.0">
+        <columns>
+          <TableColumn fx:id="nomcol" prefWidth="143.0" text="Nom" />
+          <TableColumn fx:id="scorecol" prefWidth="128.0" text="Score" />
+        </columns>
+      </TableView>
+      <Button layoutX="26.0" layoutY="209.0" mnemonicParsing="false" onAction="#supprimerJoueur" text="Supprimer" />
+      <Button layoutX="176.0" layoutY="209.0" mnemonicParsing="false" onAction="#handleRetour" text="Acceuil" />
+   </children>
+</AnchorPane>
